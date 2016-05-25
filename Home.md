@@ -8,6 +8,7 @@ For one of the tool that I was developing, I faced the same question and decided
 
 1. Below is the look and feel of the Calendar.xlsm. Row 2, Column 2 of the excel will show the date selected by user. Calendar will be loaded by clicking the command button “Show Calendar”
 (Check screenshot-1)
+![Screenshot 1](https://github.com/tusharacc/VBA-Date-Picker/blob/master/Screenshot%20-%201.png)
 2. The user form frmCalendar is made of -
 A. 42 commands button that will display date.
 B. A command button “Close” to close the user form.
