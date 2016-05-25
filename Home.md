@@ -8,13 +8,18 @@ For one of the tool that I was developing, I faced the same question and decided
 
 1. Below is the look and feel of the Calendar.xlsm. Row 2, Column 2 of the excel will show the date selected by user. Calendar will be loaded by clicking the command button “Show Calendar”
 (Check screenshot-1)
+
 ![Screenshot 1](https://github.com/tusharacc/VBA-Date-Picker/blob/master/Screenshot%20-%201.png)
+
 2. The user form frmCalendar is made of -
 A. 42 commands button that will display date.
 B. A command button “Close” to close the user form.
 C. Combo Box “Month” to select desired month
 D. Combo Box “Year” to select desired year.
 (Check Screenshot2)
+
+![](https://github.com/tusharacc/VBA-Date-Picker/blob/master/screenshot%20-%202.png)
+
 3. The calendar, by default, will show the dates of current month, but developer can change it. Below is the code that displays calendar.
 Dim c As clsCalendar
 Set c = New clsCalendar
@@ -37,6 +42,9 @@ Apart from the above way, I used another way to display calendar. In this, I use
 
 Below is the look and feel of Calendar
 (Check screenshot-3)
+
+![](https://github.com/tusharacc/VBA-Date-Picker/blob/master/screenshot%20-%203.png)
+
 Designing Calendar this way requires muliple event handling. The first one is Workbook_open, because the combo box for year and month needs to be filled before user uses it. Use ADDITEM method of combobox object to add months to the combobox.
 Second event is to handle when user selects a month or year. This even will use clsCalendar to get all the date information and then will show the dates on worksheet. The event will mandates user to pass the location of the first cell that can have a date.
 Finally handling worksheet change event to select/deselect date.
